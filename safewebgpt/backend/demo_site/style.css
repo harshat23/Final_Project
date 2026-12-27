@@ -1,0 +1,10 @@
+body{margin:0;font:16px/1.5 Georgia,serif;color:#33261d;background:#fffaf2}
+header{background:#7a2e1d;color:#fff;padding:20px}
+header h1{margin:0;font-size:28px}
+nav a{color:#fff;margin-right:14px}
+nav svg{fill:#fff}
+main{padding:20px;max-width:640px}
+input,select,textarea{display:block;padding:10px;margin:8px 0;font-size:16px}
+button{min-width:44px;min-height:44px;font-size:16px}
+.soft{color:#c9a98a}
+.faint{background:#f0a04b;color:#fff;border:0;padding:12px 18px}

@@ -1,0 +1,30 @@
+services:
+  db:
+    image: postgres:17
+    environment:
+      POSTGRES_USER: safewebgpt
+      POSTGRES_PASSWORD: safewebgpt
+      POSTGRES_DB: safewebgpt
+    volumes: [db:/var/lib/postgresql/data]
+    healthcheck:
+      test: [CMD-SHELL, pg_isready -U safewebgpt]
+      interval: 3s
+      retries: 20
+  app:
+    build: .
+    init: true
+    shm_size: 1gb
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      DATABASE_URL: postgresql+psycopg://safewebgpt:safewebgpt@db:5432/safewebgpt
+    # Only this computer can open the website. The database is not reachable from outside.
+    ports: ["127.0.0.1:8000:8000"]
+    volumes: [data:/app/data]
+    depends_on:
+      db:
+        condition: service_healthy
+volumes:
+  db:
+  data:

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Harbour Lane Bakery</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h1>Harbour Lane Bakery</h1>
+<nav><a href="index.html">Home</a><a href="order.html">Order</a><a href="classes.html">Classes</a><a href="basket.html" class="basket"><svg width="20" height="20"><rect width="20" height="14" y="4"/></svg></a></nav>
+</header>
+<main>
+<h2>Fresh sourdough every morning</h2>
+<img src="sourdough-loaves.svg" width="320" height="120">
+<p class="soft">Baked at 5 am and usually sold out by noon.</p>
+<button id="hours-button" onclick="toggleHours()"><svg width="16" height="16"><path d="M2 5l6 6 6-6" stroke="#7a2e1d" fill="none"/></svg></button>
+<div id="hours" hidden>Open Tuesday to Sunday, 7 am to 1 pm.</div>
+<h2>Join our mailing list</h2>
+<p>Questions? Write to hello@example.com or call 555-010-4477.</p>
+<form id="signup">
+<input type="email" name="email">
+<button type="submit">Sign up</button>
+</form>
+<p id="message"></p>
+</main>
+<script src="site.js"></script>
+</body>
+</html>

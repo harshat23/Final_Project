@@ -1,0 +1,6 @@
+# One address per line. The first four belong to the built-in demo website.
+# For research results, add real pages that you have permission to test.
+http://localhost:8000/demo/index.html
+http://localhost:8000/demo/order.html
+http://localhost:8000/demo/classes.html
+http://localhost:8000/demo/basket.html

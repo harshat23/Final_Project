@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Order for pickup</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>Order for pickup</h1><nav><a href="index.html">Home</a><a href="classes.html">Classes</a></nav></header>
+<main>
+<form id="order">
+<select name="bread" onchange="price()"><option value="6">Sourdough</option><option value="4">Rye</option></select>
+<input type="number" name="count" value="1" oninput="price()">
+<p>Total: <span id="total">$6</span></p>
+<button type="button" class="faint" id="note-button">Add a note</button>
+<textarea name="note" id="note" hidden></textarea>
+<button type="submit">Place order</button>
+</form>
+<p id="message"></p>
+</main>
+<script src="site.js"></script>
+</body>
+</html>
